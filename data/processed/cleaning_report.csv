@@ -1,0 +1,7 @@
+step,dropped,remaining
+Raw routes,0,67663
+Missing airport ID,423,67240
+Codeshare (re-sold flight),14565,52675
+Flight with stops,11,52664
+Self-loop,1,52663
+Airport not in airports.dat,378,52285

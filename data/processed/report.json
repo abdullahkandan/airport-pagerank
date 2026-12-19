@@ -1,0 +1,45 @@
+{
+  "cleaning": [
+    {
+      "step": "Raw routes",
+      "dropped": 0,
+      "remaining": 67663
+    },
+    {
+      "step": "Missing airport ID",
+      "dropped": 423,
+      "remaining": 67240
+    },
+    {
+      "step": "Codeshare (re-sold flight)",
+      "dropped": 14565,
+      "remaining": 52675
+    },
+    {
+      "step": "Flight with stops",
+      "dropped": 11,
+      "remaining": 52664
+    },
+    {
+      "step": "Self-loop",
+      "dropped": 1,
+      "remaining": 52663
+    },
+    {
+      "step": "Airport not in airports.dat",
+      "dropped": 378,
+      "remaining": 52285
+    }
+  ],
+  "raw_airports": 7698,
+  "airports": 2988,
+  "edges": 33854,
+  "countries": 223,
+  "dangling_airports": 23,
+  "largest_scc": 2900,
+  "strongly_connected_components": 63,
+  "damping": 0.85,
+  "tol": 1e-10,
+  "iterations": 56,
+  "final_l1_change": 2.633676928278866e-07
+}
