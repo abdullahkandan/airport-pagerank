@@ -1,0 +1,2 @@
+# Keep data files byte-for-byte as downloaded and built.
+data/** -text
